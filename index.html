@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Session 31 – Loops, Array Methods & Escape Characters</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container py-5">
+    <h1 class="mb-4">Loops, Array Methods &amp; Escape Characters</h1>
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="card h-100"><div class="card-body">
+          <h5 class="card-title">1. Loops</h5>
+          <button class="btn btn-sm btn-primary" onclick="runWhile()">while</button>
+          <button class="btn btn-sm btn-primary" onclick="runDoWhile()">do…while</button>
+          <button class="btn btn-sm btn-primary" onclick="runFor()">for</button>
+          <pre id="loops" class="out mt-3"></pre>
+        </div></div>
+      </div>
+      <div class="col-lg-4">
+        <div class="card h-100"><div class="card-body">
+          <h5 class="card-title">2. Loop over an array → page</h5>
+          <h2 id="demo" class="h5">Lorem ipsum dolor sit amet.</h2>
+          <button class="btn btn-sm btn-success" onclick="printNames()">Print names</button>
+          <h5 class="card-title mt-4">for…in over an object</h5>
+          <button class="btn btn-sm btn-success" onclick="printPerson()">Print person</button>
+          <pre id="person" class="out mt-3"></pre>
+        </div></div>
+      </div>
+      <div class="col-lg-4">
+        <div class="card h-100"><div class="card-body">
+          <h5 class="card-title">3. Array methods</h5>
+          <div class="d-flex flex-wrap gap-1 mb-2">
+            <button class="btn btn-sm btn-outline-dark" onclick="arr('pop')">pop()</button>
+            <button class="btn btn-sm btn-outline-dark" onclick="arr('push')">push("dina")</button>
+            <button class="btn btn-sm btn-outline-dark" onclick="arr('shift')">shift()</button>
+            <button class="btn btn-sm btn-outline-dark" onclick="arr('unshift')">unshift("omar")</button>
+            <button class="btn btn-sm btn-outline-dark" onclick="arr('delete')">delete [0]</button>
+            <button class="btn btn-sm btn-outline-dark" onclick="arr('splice')">splice(1,0,"omar","kareem")</button>
+            <button class="btn btn-sm btn-outline-dark" onclick="arr('sort')">sort()</button>
+            <button class="btn btn-sm btn-outline-dark" onclick="arr('reverse')">reverse()</button>
+            <button class="btn btn-sm btn-outline-danger" onclick="arr('reset')">reset</button>
+          </div>
+          <pre id="array" class="out"></pre>
+        </div></div>
+      </div>
+      <div class="col-12">
+        <div class="card"><div class="card-body">
+          <h5 class="card-title">4. Escape characters</h5>
+          <pre id="escape" class="out"></pre>
+        </div></div>
+      </div>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
